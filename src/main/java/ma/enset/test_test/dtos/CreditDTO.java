@@ -1,0 +1,10 @@
+package ma.enset.test_test.dtos;
+
+import lombok.Data;
+
+@Data
+public class CreditDTO {
+    private String accountId;
+    private double amount;
+    private String description;
+}
